@@ -1,0 +1,184 @@
+:root {
+    /* Colors */
+    --blur: #1e1e2e33;
+    --rosewater: #f5e0dc;
+    --flamingo:  #f2cdcd;
+    --pink:      #f5c2e7;
+    --mauve:     #cba6f7;
+    --red:       #f38ba8;
+    --maroon:    #eba0ac;
+    --peach:     #fab387;
+    --yellow:    #f9e2af;
+    --green:     #a6e3a1;
+    --teal:      #94e2d5;
+    --sky:       #89dceb;
+    --sapphire:  #74c7ec;
+    --blue:      #89b4fa;
+    --lavender:  #b4befe;
+
+    /* Text */
+    --text:      #cdd6f4;
+    --subtext1:  #bac2de;
+    --subtext0:  #a6adc8;
+
+    /* Overlays */
+    --overlay2:  #9399b2;
+    --overlay1:  #7f849c;
+    --overlay0:  #6c7086;
+
+    /* Surfaces */
+    --surface2:  #585b70;
+    --surface1:  #45475a;
+    --surface0:  #313244;
+
+    /* Backgrounds */
+    --base:      #1e1e2e;
+    --mantle:    #181825;
+    --crust:     #11111b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--base);
+    min-height: 100vh;
+}
+
+p {
+    color: var(--text);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0px;
+    padding: 15px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.navbar div {
+    background-color: var(--blur);
+    backdrop-filter: blur(12px);
+    padding: 12px 20px;
+    border-radius: 14px;
+}
+
+.navbar div:hover {
+    background-color: #31324499;
+    transform: translateY(-2px);
+}
+
+#Home a,
+#Ach a,
+#Serv a,
+#Me a {
+    color: var(--mauve);
+    font-size: 25px;
+}
+
+#Home a:hover,
+#Ach a:hover,
+#Serv a:hover,
+#Me a:hover {
+    color: var(--green);
+}
+
+.hero {
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(17, 17, 27, 0.85),
+            rgba(17, 17, 27, 0.15)
+        ),
+        url("https://raw.githubusercontent.com/christofermezen-prog/Wallpaper/fc50ab770d0661fd46c81c4e2df4489e7dff6183/1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 100px 8% 0;
+
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    box-sizing: border-box;
+}
+
+
+
+.content {
+    max-width: 550px;
+    align-content: center;
+}
+
+.content h1 {
+    color: var(--text);
+    font-size: 3rem;
+}
+
+.content p {
+    color: var(--subtext0);
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+
+    background-color: var(--mauve);
+    color: var(--base);
+
+    text-decoration: none;
+    border-radius: 12px;
+}
+
+.information {
+    gap: 60px;
+
+    padding: 60px;
+}
+
+.info-card {
+    background-color: var(--crust);
+    border-radius: 24px;
+    padding: 35px;
+    min-height: 250px;
+    align-content: center;
+    align-items: center;
+}
+
+.information p,
+.information h2 {
+    padding-left: 50px;
+    color: var(--text);
+}
+
+.information h2 {
+    font-size: 60px;
+}
+
+.information p {
+    font-size: 30px;
+}
+
+footer {
+    background-color: var(--crust);
+    padding-left: 50px;
+    font-size: 25px;
+    padding-top: 3px;
+}
